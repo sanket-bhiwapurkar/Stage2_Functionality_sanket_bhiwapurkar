@@ -52,3 +52,9 @@ $(window).on("load", function () {
   $(".root").removeClass("d-none");
   $("body").addClass("loaded");
 });
+
+// Initialise AOS
+AOS.init({
+  duration: 1000,
+  once: true,
+});

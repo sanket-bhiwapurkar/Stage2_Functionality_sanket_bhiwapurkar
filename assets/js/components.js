@@ -1,5 +1,5 @@
-const Components = {
-    pageLoader: `<div
+const components = {
+  pageLoader: `<div
         class="position-fixed top-0 start-0 w-100 h-100 bg-white d-flex justify-content-center align-items-center"
         style="z-index: 9999;">
 
@@ -17,7 +17,7 @@ const Components = {
         </div>
 
     </div>`,
-    header: `
+  header: `
 <nav class="navbar navbar-expand-lg bg-light px-3">
     <div class="container-fluid">
 
@@ -61,7 +61,7 @@ const Components = {
 </nav>
 `,
 
-    footer: `<footer class="p-3 p-md-5 bg-light">
+  footer: `<footer class="p-3 p-md-5 bg-light">
     <div class="container-fluid text-primary">
         <div class="row">
             <div class="col-6 col-md-3 mb-3">
@@ -109,5 +109,5 @@ const Components = {
             <p>© 2026 Computer Applications Department. All rights reserved.</p>
         </div>
     </div>
-</footer>`
-}
+</footer>`,
+};

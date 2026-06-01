@@ -412,6 +412,16 @@ textarea {
   border-radius: 20px !important;
 }
 
+input:not(:placeholder-shown):invalid,
+textarea:not(:placeholder-shown):invalid {
+  border-color: red;
+}
+
+input:not(:placeholder-shown):valid,
+textarea:not(:placeholder-shown):valid {
+  border-color: green;
+}
+
 /* UTILITIES */
 
 .w-fit {

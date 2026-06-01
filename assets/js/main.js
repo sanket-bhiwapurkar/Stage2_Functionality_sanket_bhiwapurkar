@@ -23,6 +23,26 @@ $(document).ready(function () {
       this.reset();
     }
   });
+
+  // Slide to Top
+  $(window).on("scroll", function () {
+    if ($(this).scrollTop() > 300) {
+      $("#goTopBtn").addClass("show");
+    } else {
+      $("#goTopBtn").removeClass("show");
+    }
+  });
+
+  $("#goTopBtn").on("click", function (e) {
+    e.preventDefault();
+
+    $("html, body").animate(
+      {
+        scrollTop: 0,
+      },
+      500,
+    );
+  });
 });
 
 $(window).on("load", function () {

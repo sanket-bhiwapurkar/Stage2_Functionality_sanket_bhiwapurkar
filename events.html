@@ -1,372 +1,462 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
     <title>Events</title>
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap"
-        rel="stylesheet">
+      href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
 
     <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
 
     <!-- External styles -->
-    <link rel="stylesheet" href="assets/css/style.css">
-</head>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
 
-<body data-page="events">
+  <body data-page="events">
     <div id="page-loader"></div>
 
     <div class="root d-none">
-        <!-- Header -->
-        <div id="header"></div>
-        <!-- End Header -->
+      <!-- Header -->
+      <div id="header"></div>
+      <!-- End Header -->
 
-        <main class="container-fluid">
-            <!-- Hero -->
-            <section class="page-hero d-flex align-items-center">
-                <div class="container-fluid text-center p-3 p-md-5">
-                    <h1 class="display-4 fw-bold text-white">
-                        We don’t just teach computing.<br>
-                        We build creators.
-                    </h1>
-                    <p class="lead mt-3 text-white-50">
-                        A student-driven department shaping future developers through practice, collaboration, and
-                        innovation.
-                    </p>
-                    <div class="mt-4 d-flex flex-column flex-sm-row justify-content-center gap-2">
-                        <a href="#" class="btn btn-light btn-lg px-4">Join Community</a>
-                        <a href="#events" class="btn btn-outline-light btn-lg px-4">Explore Events</a>
-                    </div>
-                </div>
-            </section>
-            <!-- End Hero -->
+      <main class="container-fluid">
+        <!-- Hero -->
+        <section class="page-hero d-flex align-items-center">
+          <div class="container-fluid text-center p-3 p-md-5">
+            <h1 class="display-4 fw-bold text-white">
+              We don’t just teach computing.<br />
+              We build creators.
+            </h1>
+            <p class="lead mt-3 text-white-50">
+              A student-driven department shaping future developers through
+              practice, collaboration, and innovation.
+            </p>
+            <div
+              class="mt-4 d-flex flex-column flex-sm-row justify-content-center gap-2"
+            >
+              <a href="#" class="btn btn-light btn-lg px-4">Join Community</a>
+              <a href="#events" class="btn btn-outline-light btn-lg px-4"
+                >Explore Events</a
+              >
+            </div>
+          </div>
+        </section>
+        <!-- End Hero -->
 
-            <!-- Upcoming Events -->
-            <section id="events" class="p-3 p-md-5 bg-light container-fluid">
-                <!-- Section Header -->
-                <div
-                    class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center mb-5">
-                    <div>
-                        <h2 class="fw-bold mb-1">Upcoming Events</h2>
-                        <p class="mb-0">
-                            Stay updated with our latest activities and events.
-                        </p>
-                    </div>
-                </div>
-                <!-- End Section Header -->
+        <!-- Upcoming Events -->
+        <section id="events" class="p-3 p-md-5 bg-light container-fluid">
+          <!-- Section Header -->
+          <div
+            class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center mb-5"
+          >
+            <div>
+              <h2 class="fw-bold mb-1">Upcoming Events</h2>
+              <p class="mb-0">
+                Stay updated with our latest activities and events.
+              </p>
+            </div>
+          </div>
+          <!-- End Section Header -->
 
-                <!-- Events -->
-                <div class="row py-4 m-0 border-top border-bottom d-flex align-items-center">
-                    <div class="me-auto col-12 col-lg-6">
-                        <h6 class="mb-1">CodeSprint 2026 - A 24-hour coding challenge to test your skills and creativity
-                        </h6>
-                        <p class="small mb-3 mb-lg-0">
-                            <span><i class="bi bi-geo-alt-fill"></i> Bangalore</span>
-                            <span class="mx-2">●</span>
-                            <span><i class="bi bi-calendar-week-fill"></i> 12 January 2026</span>
-                            <span class="mx-2">●</span>
-                            <span>Hackathon</span>
-                        </p>
-                    </div>
-                    <div class="col-12 col-md-8 col-lg-auto d-flex gap-1 mb-3 mb-md-0 me-lg-4">
-                        <div class="text-center">
-                            <div class="small fw-bold">11</div>
-                            <div class="small">DAYS</div>
-                        </div>
-                        <div class="small fw-bold lh-sm">
-                            :
-                        </div>
-                        <div class="text-center">
-                            <div class="small fw-bold">15</div>
-                            <div class="small">HOURS</div>
-                        </div>
-                        <div class="small fw-bold lh-sm">
-                            :
-                        </div>
-                        <div class="text-center">
-                            <div class="small fw-bold">42</div>
-                            <div class="small">MINUTES</div>
-                        </div>
-                        <div class="small fw-bold lh-sm">
-                            :
-                        </div>
-                        <div class="text-center">
-                            <div class="small fw-bold">16</div>
-                            <div class="small">SECONDS</div>
-                        </div>
-                    </div>
-                    <button class="col-12 col-md-4 col-lg-auto btn btn-primary w-fit">
-                        Regiser <i class="bi bi-arrow-up-right-square text-white ms-2"></i>
-                    </button>
-                </div>
+          <!-- Events -->
+          <div
+            class="row py-4 m-0 border-top border-bottom d-flex align-items-center"
+          >
+            <div class="me-auto col-12 col-lg-6">
+              <h6 class="mb-1">
+                CodeSprint 2026 - A 24-hour coding challenge to test your skills
+                and creativity
+              </h6>
+              <p class="small mb-3 mb-lg-0">
+                <span><i class="bi bi-geo-alt-fill"></i> Bangalore</span>
+                <span class="mx-2">●</span>
+                <span
+                  ><i class="bi bi-calendar-week-fill"></i> 12 January
+                  2026</span
+                >
+                <span class="mx-2">●</span>
+                <span>Hackathon</span>
+              </p>
+            </div>
+            <div
+              class="col-12 col-md-8 col-lg-auto d-flex gap-1 mb-3 mb-md-0 me-lg-4"
+            >
+              <div class="text-center">
+                <div class="small fw-bold">11</div>
+                <div class="small">DAYS</div>
+              </div>
+              <div class="small fw-bold lh-sm">:</div>
+              <div class="text-center">
+                <div class="small fw-bold">15</div>
+                <div class="small">HOURS</div>
+              </div>
+              <div class="small fw-bold lh-sm">:</div>
+              <div class="text-center">
+                <div class="small fw-bold">42</div>
+                <div class="small">MINUTES</div>
+              </div>
+              <div class="small fw-bold lh-sm">:</div>
+              <div class="text-center">
+                <div class="small fw-bold">16</div>
+                <div class="small">SECONDS</div>
+              </div>
+            </div>
+            <button class="col-12 col-md-4 col-lg-auto btn btn-primary w-fit">
+              Regiser
+              <i class="bi bi-arrow-up-right-square text-white ms-2"></i>
+            </button>
+          </div>
 
-                <div class="row py-4 m-0 border-top border-bottom d-flex align-items-center">
-                    <div class="me-auto col-12 col-lg-6">
-                        <h6 class="mb-1">UI/UX Design Sprint — Learn wireframing, prototyping, and product thinking in
-                            one intensive day
-                        </h6>
-                        <p class="small mb-3 mb-lg-0">
-                            <span><i class="bi bi-geo-alt-fill"></i> Nagpur</span>
-                            <span class="mx-2">●</span>
-                            <span><i class="bi bi-calendar-week-fill"></i> 03 February 2026</span>
-                            <span class="mx-2">●</span>
-                            <span>Workshop</span>
-                        </p>
-                    </div>
-                    <div class="col-12 col-md-8 col-lg-auto d-flex gap-1 mb-3 mb-md-0 me-lg-4">
-                        <div class="text-center">
-                            <div class="small fw-bold">34</div>
-                            <div class="small">DAYS</div>
-                        </div>
-                        <div class="small fw-bold lh-sm">:</div>
-                        <div class="text-center">
-                            <div class="small fw-bold">08</div>
-                            <div class="small">HOURS</div>
-                        </div>
-                        <div class="small fw-bold lh-sm">:</div>
-                        <div class="text-center">
-                            <div class="small fw-bold">14</div>
-                            <div class="small">MINUTES</div>
-                        </div>
-                        <div class="small fw-bold lh-sm">:</div>
-                        <div class="text-center">
-                            <div class="small fw-bold">22</div>
-                            <div class="small">SECONDS</div>
-                        </div>
-                    </div>
-                    <button class="col-12 col-md-4 col-lg-auto btn btn-primary w-fit">
-                        Register <i class="bi bi-arrow-up-right-square text-white ms-2"></i>
-                    </button>
-                </div>
+          <div
+            class="row py-4 m-0 border-top border-bottom d-flex align-items-center"
+          >
+            <div class="me-auto col-12 col-lg-6">
+              <h6 class="mb-1">
+                UI/UX Design Sprint — Learn wireframing, prototyping, and
+                product thinking in one intensive day
+              </h6>
+              <p class="small mb-3 mb-lg-0">
+                <span><i class="bi bi-geo-alt-fill"></i> Nagpur</span>
+                <span class="mx-2">●</span>
+                <span
+                  ><i class="bi bi-calendar-week-fill"></i> 03 February
+                  2026</span
+                >
+                <span class="mx-2">●</span>
+                <span>Workshop</span>
+              </p>
+            </div>
+            <div
+              class="col-12 col-md-8 col-lg-auto d-flex gap-1 mb-3 mb-md-0 me-lg-4"
+            >
+              <div class="text-center">
+                <div class="small fw-bold">34</div>
+                <div class="small">DAYS</div>
+              </div>
+              <div class="small fw-bold lh-sm">:</div>
+              <div class="text-center">
+                <div class="small fw-bold">08</div>
+                <div class="small">HOURS</div>
+              </div>
+              <div class="small fw-bold lh-sm">:</div>
+              <div class="text-center">
+                <div class="small fw-bold">14</div>
+                <div class="small">MINUTES</div>
+              </div>
+              <div class="small fw-bold lh-sm">:</div>
+              <div class="text-center">
+                <div class="small fw-bold">22</div>
+                <div class="small">SECONDS</div>
+              </div>
+            </div>
+            <button class="col-12 col-md-4 col-lg-auto btn btn-primary w-fit">
+              Register
+              <i class="bi bi-arrow-up-right-square text-white ms-2"></i>
+            </button>
+          </div>
 
-                <div class="row py-4 m-0 border-top border-bottom d-flex align-items-center">
-                    <div class="me-auto col-12 col-lg-6">
-                        <h6 class="mb-1">Campus Hack Night — Build mini apps, network with peers, and solve fun coding
-                            challenges</h6>
-                        <p class="small mb-3 mb-lg-0">
-                            <span><i class="bi bi-geo-alt-fill"></i> Pune</span>
-                            <span class="mx-2">●</span>
-                            <span><i class="bi bi-calendar-week-fill"></i> 18 February 2026</span>
-                            <span class="mx-2">●</span>
-                            <span>Hackathon</span>
-                        </p>
-                    </div>
-                    <div class="col-12 col-md-8 col-lg-auto d-flex gap-1 mb-3 mb-md-0 me-lg-4">
-                        <div class="text-center">
-                            <div class="small fw-bold">49</div>
-                            <div class="small">DAYS</div>
-                        </div>
-                        <div class="small fw-bold lh-sm">:</div>
-                        <div class="text-center">
-                            <div class="small fw-bold">13</div>
-                            <div class="small">HOURS</div>
-                        </div>
-                        <div class="small fw-bold lh-sm">:</div>
-                        <div class="text-center">
-                            <div class="small fw-bold">51</div>
-                            <div class="small">MINUTES</div>
-                        </div>
-                        <div class="small fw-bold lh-sm">:</div>
-                        <div class="text-center">
-                            <div class="small fw-bold">09</div>
-                            <div class="small">SECONDS</div>
-                        </div>
-                    </div>
-                    <button class="col-12 col-md-4 col-lg-auto btn btn-primary w-fit">
-                        Register <i class="bi bi-arrow-up-right-square text-white ms-2"></i>
-                    </button>
-                </div>
+          <div
+            class="row py-4 m-0 border-top border-bottom d-flex align-items-center"
+          >
+            <div class="me-auto col-12 col-lg-6">
+              <h6 class="mb-1">
+                Campus Hack Night — Build mini apps, network with peers, and
+                solve fun coding challenges
+              </h6>
+              <p class="small mb-3 mb-lg-0">
+                <span><i class="bi bi-geo-alt-fill"></i> Pune</span>
+                <span class="mx-2">●</span>
+                <span
+                  ><i class="bi bi-calendar-week-fill"></i> 18 February
+                  2026</span
+                >
+                <span class="mx-2">●</span>
+                <span>Hackathon</span>
+              </p>
+            </div>
+            <div
+              class="col-12 col-md-8 col-lg-auto d-flex gap-1 mb-3 mb-md-0 me-lg-4"
+            >
+              <div class="text-center">
+                <div class="small fw-bold">49</div>
+                <div class="small">DAYS</div>
+              </div>
+              <div class="small fw-bold lh-sm">:</div>
+              <div class="text-center">
+                <div class="small fw-bold">13</div>
+                <div class="small">HOURS</div>
+              </div>
+              <div class="small fw-bold lh-sm">:</div>
+              <div class="text-center">
+                <div class="small fw-bold">51</div>
+                <div class="small">MINUTES</div>
+              </div>
+              <div class="small fw-bold lh-sm">:</div>
+              <div class="text-center">
+                <div class="small fw-bold">09</div>
+                <div class="small">SECONDS</div>
+              </div>
+            </div>
+            <button class="col-12 col-md-4 col-lg-auto btn btn-primary w-fit">
+              Register
+              <i class="bi bi-arrow-up-right-square text-white ms-2"></i>
+            </button>
+          </div>
 
-                <div class="row py-4 m-0 border-top border-bottom d-flex align-items-center">
-                    <div class="me-auto col-12 col-lg-6">
-                        <h6 class="mb-1">AI Tools for Students — Discover productivity tools, prompting, and smart
-                            automation workflows
-                        </h6>
-                        <p class="small mb-3 mb-lg-0">
-                            <span><i class="bi bi-geo-alt-fill"></i> Mumbai</span>
-                            <span class="mx-2">●</span>
-                            <span><i class="bi bi-calendar-week-fill"></i> 01 March 2026</span>
-                            <span class="mx-2">●</span>
-                            <span>Seminar</span>
-                        </p>
-                    </div>
-                    <div class="col-12 col-md-8 col-lg-auto d-flex gap-1 mb-3 mb-md-0 me-lg-4">
-                        <div class="text-center">
-                            <div class="small fw-bold">60</div>
-                            <div class="small">DAYS</div>
-                        </div>
-                        <div class="small fw-bold lh-sm">:</div>
-                        <div class="text-center">
-                            <div class="small fw-bold">06</div>
-                            <div class="small">HOURS</div>
-                        </div>
-                        <div class="small fw-bold lh-sm">:</div>
-                        <div class="text-center">
-                            <div class="small fw-bold">10</div>
-                            <div class="small">MINUTES</div>
-                        </div>
-                        <div class="small fw-bold lh-sm">:</div>
-                        <div class="text-center">
-                            <div class="small fw-bold">45</div>
-                            <div class="small">SECONDS</div>
-                        </div>
-                    </div>
-                    <button class="col-12 col-md-4 col-lg-auto btn btn-primary w-fit">
-                        Register <i class="bi bi-arrow-up-right-square text-white ms-2"></i>
-                    </button>
-                </div>
+          <div
+            class="row py-4 m-0 border-top border-bottom d-flex align-items-center"
+          >
+            <div class="me-auto col-12 col-lg-6">
+              <h6 class="mb-1">
+                AI Tools for Students — Discover productivity tools, prompting,
+                and smart automation workflows
+              </h6>
+              <p class="small mb-3 mb-lg-0">
+                <span><i class="bi bi-geo-alt-fill"></i> Mumbai</span>
+                <span class="mx-2">●</span>
+                <span
+                  ><i class="bi bi-calendar-week-fill"></i> 01 March 2026</span
+                >
+                <span class="mx-2">●</span>
+                <span>Seminar</span>
+              </p>
+            </div>
+            <div
+              class="col-12 col-md-8 col-lg-auto d-flex gap-1 mb-3 mb-md-0 me-lg-4"
+            >
+              <div class="text-center">
+                <div class="small fw-bold">60</div>
+                <div class="small">DAYS</div>
+              </div>
+              <div class="small fw-bold lh-sm">:</div>
+              <div class="text-center">
+                <div class="small fw-bold">06</div>
+                <div class="small">HOURS</div>
+              </div>
+              <div class="small fw-bold lh-sm">:</div>
+              <div class="text-center">
+                <div class="small fw-bold">10</div>
+                <div class="small">MINUTES</div>
+              </div>
+              <div class="small fw-bold lh-sm">:</div>
+              <div class="text-center">
+                <div class="small fw-bold">45</div>
+                <div class="small">SECONDS</div>
+              </div>
+            </div>
+            <button class="col-12 col-md-4 col-lg-auto btn btn-primary w-fit">
+              Register
+              <i class="bi bi-arrow-up-right-square text-white ms-2"></i>
+            </button>
+          </div>
 
-                <div class="row py-4 m-0 border-top border-bottom d-flex align-items-center">
-                    <div class="me-auto col-12 col-lg-6">
-                        <h6 class="mb-1">Startup Idea Pitch Day — Present your concepts to mentors and receive practical
-                            feedback</h6>
-                        <p class="small mb-3 mb-lg-0">
-                            <span><i class="bi bi-geo-alt-fill"></i> Hyderabad</span>
-                            <span class="mx-2">●</span>
-                            <span><i class="bi bi-calendar-week-fill"></i> 20 March 2026</span>
-                            <span class="mx-2">●</span>
-                            <span>Competition</span>
-                        </p>
-                    </div>
-                    <div class="col-12 col-md-8 col-lg-auto d-flex gap-1 mb-3 mb-md-0 me-lg-4">
-                        <div class="text-center">
-                            <div class="small fw-bold">79</div>
-                            <div class="small">DAYS</div>
-                        </div>
-                        <div class="small fw-bold lh-sm">:</div>
-                        <div class="text-center">
-                            <div class="small fw-bold">17</div>
-                            <div class="small">HOURS</div>
-                        </div>
-                        <div class="small fw-bold lh-sm">:</div>
-                        <div class="text-center">
-                            <div class="small fw-bold">24</div>
-                            <div class="small">MINUTES</div>
-                        </div>
-                        <div class="small fw-bold lh-sm">:</div>
-                        <div class="text-center">
-                            <div class="small fw-bold">18</div>
-                            <div class="small">SECONDS</div>
-                        </div>
-                    </div>
-                    <button class="col-12 col-md-4 col-lg-auto btn btn-primary w-fit">
-                        Register <i class="bi bi-arrow-up-right-square text-white ms-2"></i>
-                    </button>
-                </div>
-            </section>
-            <!-- Upcoming Events -->
+          <div
+            class="row py-4 m-0 border-top border-bottom d-flex align-items-center"
+          >
+            <div class="me-auto col-12 col-lg-6">
+              <h6 class="mb-1">
+                Startup Idea Pitch Day — Present your concepts to mentors and
+                receive practical feedback
+              </h6>
+              <p class="small mb-3 mb-lg-0">
+                <span><i class="bi bi-geo-alt-fill"></i> Hyderabad</span>
+                <span class="mx-2">●</span>
+                <span
+                  ><i class="bi bi-calendar-week-fill"></i> 20 March 2026</span
+                >
+                <span class="mx-2">●</span>
+                <span>Competition</span>
+              </p>
+            </div>
+            <div
+              class="col-12 col-md-8 col-lg-auto d-flex gap-1 mb-3 mb-md-0 me-lg-4"
+            >
+              <div class="text-center">
+                <div class="small fw-bold">79</div>
+                <div class="small">DAYS</div>
+              </div>
+              <div class="small fw-bold lh-sm">:</div>
+              <div class="text-center">
+                <div class="small fw-bold">17</div>
+                <div class="small">HOURS</div>
+              </div>
+              <div class="small fw-bold lh-sm">:</div>
+              <div class="text-center">
+                <div class="small fw-bold">24</div>
+                <div class="small">MINUTES</div>
+              </div>
+              <div class="small fw-bold lh-sm">:</div>
+              <div class="text-center">
+                <div class="small fw-bold">18</div>
+                <div class="small">SECONDS</div>
+              </div>
+            </div>
+            <button class="col-12 col-md-4 col-lg-auto btn btn-primary w-fit">
+              Register
+              <i class="bi bi-arrow-up-right-square text-white ms-2"></i>
+            </button>
+          </div>
+        </section>
+        <!-- Upcoming Events -->
 
-            <!-- Our Journey -->
-            <section class="p-3 p-md-5 bg-white container-fluid">
-                <div class="mb-5 text-center">
-                    <h2 class="fw-bold">Our Journey</h2>
-                    <p>A story of growth, success, and good times.</p>
-                </div>
-                <div class="timeline position-relative">
-                    <div class="row align-items-center mb-5">
-                        <div class="col-md-5 text-md-end">
-                            <h6 class="fw-bold">2022 — The Beginning</h6>
-                            <p class="text-body-secondary small mb-0">
-                                A small group exploring coding beyond classrooms.
-                            </p>
-                        </div>
-                        <div class="col-md-2 d-flex justify-content-center position-relative">
-                            <div class="timeline-dot"></div>
-                        </div>
-                        <div class="images-wrapper col-md-5 d-flex mt-4 mt-md-0">
-                            <img src="assets/images/gallery/pexels-photo-6804071.jpeg"
-                                class="img-fluid shadow-sm timeline-img">
-                            <img src="https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg"
-                                class="timeline-img-sm shadow-sm">
-                        </div>
-                    </div>
+        <!-- Our Journey -->
+        <section class="p-3 p-md-5 bg-white container-fluid">
+          <div class="mb-5 text-center">
+            <h2 class="fw-bold">Our Journey</h2>
+            <p>A story of growth, success, and good times.</p>
+          </div>
+          <div class="timeline position-relative">
+            <div class="row align-items-center mb-5">
+              <div class="col-md-5 text-md-end">
+                <h6 class="fw-bold">2022 — The Beginning</h6>
+                <p class="text-body-secondary small mb-0">
+                  A small group exploring coding beyond classrooms.
+                </p>
+              </div>
+              <div
+                class="col-md-2 d-flex justify-content-center position-relative"
+              >
+                <div class="timeline-dot"></div>
+              </div>
+              <div class="images-wrapper col-md-5 d-flex mt-4 mt-md-0">
+                <img
+                  src="assets/images/gallery/pexels-photo-6804071.jpeg"
+                  class="img-fluid shadow-sm timeline-img"
+                />
+                <img
+                  src="https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg"
+                  class="timeline-img-sm shadow-sm"
+                />
+              </div>
+            </div>
 
-                    <div class="row align-items-center mb-5">
-                        <div class="images-wrapper col-md-5 d-flex order-md-1 order-3 mt-4 mt-md-0">
-                            <img src="https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg"
-                                class="img-fluid shadow-sm timeline-img">
-                            <img src="assets/images/gallery/pexels-photo-29627312.jpeg"
-                                class=" timeline-img-sm shadow-sm">
-                        </div>
-                        <div class="col-md-2 d-flex justify-content-center position-relative order-2">
-                            <div class="timeline-dot"></div>
-                        </div>
-                        <div class="col-md-5 order-md-3 order-1 text-md-start">
-                            <h6 class="fw-bold">2023 — Growth</h6>
-                            <p class="text-body-secondary small mb-0">
-                                Workshops, projects, and real development experience.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="row align-items-center mb-5">
-                        <div class="col-md-5 text-md-end">
-                            <h6 class="fw-bold">2024 — Recognition</h6>
-                            <p class="text-body-secondary small mb-0">
-                                Students won inter-college competitions and launched impactful team projects.
-                            </p>
-                        </div>
-                        <div class="col-md-2 d-flex justify-content-center position-relative">
-                            <div class="timeline-dot"></div>
-                        </div>
-                        <div class="images-wrapper col-md-5 d-flex mt-4 mt-md-0">
-                            <img src="https://images.pexels.com/photos/29708258/pexels-photo-29708258.jpeg"
-                                class="img-fluid shadow-sm timeline-img">
-                            <img src="https://images.pexels.com/photos/4940642/pexels-photo-4940642.jpeg"
-                                class="timeline-img-sm shadow-sm">
-                        </div>
-                    </div>
+            <div class="row align-items-center mb-5">
+              <div
+                class="images-wrapper col-md-5 d-flex order-md-1 order-3 mt-4 mt-md-0"
+              >
+                <img
+                  src="https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg"
+                  class="img-fluid shadow-sm timeline-img"
+                />
+                <img
+                  src="assets/images/gallery/pexels-photo-29627312.jpeg"
+                  class="timeline-img-sm shadow-sm"
+                />
+              </div>
+              <div
+                class="col-md-2 d-flex justify-content-center position-relative order-2"
+              >
+                <div class="timeline-dot"></div>
+              </div>
+              <div class="col-md-5 order-md-3 order-1 text-md-start">
+                <h6 class="fw-bold">2023 — Growth</h6>
+                <p class="text-body-secondary small mb-0">
+                  Workshops, projects, and real development experience.
+                </p>
+              </div>
+            </div>
+            <div class="row align-items-center mb-5">
+              <div class="col-md-5 text-md-end">
+                <h6 class="fw-bold">2024 — Recognition</h6>
+                <p class="text-body-secondary small mb-0">
+                  Students won inter-college competitions and launched impactful
+                  team projects.
+                </p>
+              </div>
+              <div
+                class="col-md-2 d-flex justify-content-center position-relative"
+              >
+                <div class="timeline-dot"></div>
+              </div>
+              <div class="images-wrapper col-md-5 d-flex mt-4 mt-md-0">
+                <img
+                  src="https://images.pexels.com/photos/29708258/pexels-photo-29708258.jpeg"
+                  class="img-fluid shadow-sm timeline-img"
+                />
+                <img
+                  src="https://images.pexels.com/photos/4940642/pexels-photo-4940642.jpeg"
+                  class="timeline-img-sm shadow-sm"
+                />
+              </div>
+            </div>
 
-                    <div class="row align-items-center mb-5">
-                        <div class="images-wrapper col-md-5 d-flex order-md-1 order-3 mt-4 mt-md-0">
-                            <img src="https://images.pexels.com/photos/7942464/pexels-photo-7942464.jpeg"
-                                class="img-fluid shadow-sm timeline-img">
-                            <img src="https://images.pexels.com/photos/25489520/pexels-photo-25489520.jpeg"
-                                class="timeline-img-sm shadow-sm">
-                        </div>
-                        <div class="col-md-2 d-flex justify-content-center position-relative order-2">
-                            <div class="timeline-dot"></div>
-                        </div>
-                        <div class="col-md-5 order-md-3 order-1 text-md-start">
-                            <h6 class="fw-bold">2025 — Community Impact</h6>
-                            <p class="text-body-secondary small mb-0">
-                                Expanded events, stronger mentorship, and a growing culture of builders.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- End Our Journey -->
-        </main>
+            <div class="row align-items-center mb-5">
+              <div
+                class="images-wrapper col-md-5 d-flex order-md-1 order-3 mt-4 mt-md-0"
+              >
+                <img
+                  src="https://images.pexels.com/photos/7942464/pexels-photo-7942464.jpeg"
+                  class="img-fluid shadow-sm timeline-img"
+                />
+                <img
+                  src="https://images.pexels.com/photos/25489520/pexels-photo-25489520.jpeg"
+                  class="timeline-img-sm shadow-sm"
+                />
+              </div>
+              <div
+                class="col-md-2 d-flex justify-content-center position-relative order-2"
+              >
+                <div class="timeline-dot"></div>
+              </div>
+              <div class="col-md-5 order-md-3 order-1 text-md-start">
+                <h6 class="fw-bold">2025 — Community Impact</h6>
+                <p class="text-body-secondary small mb-0">
+                  Expanded events, stronger mentorship, and a growing culture of
+                  builders.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- End Our Journey -->
+      </main>
 
-        <!-- Footer -->
-        <div id="footer"></div>
-        <!-- End Footer -->
+      <!-- Footer -->
+      <div id="footer"></div>
+      <!-- End Footer -->
     </div>
 
+    <!-- Slide to Top -->
+    <a href="#" id="goTopBtn"> ↑ </a>
+    <!-- End Slide to Top -->
+
     <!-- jQuery -->
-    <script src="https://code.jquery.com/jquery-4.0.0.min.js"
-        integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+    <script
+      src="https://code.jquery.com/jquery-4.0.0.min.js"
+      integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao="
+      crossorigin="anonymous"
+    ></script>
 
     <!-- External script -->
     <script src="assets/js/components.js"></script>
     <script src="assets/js/main.js"></script>
 
     <!-- Bootstrap -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-        crossorigin="anonymous"></script>
-</body>
-
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
 </html>

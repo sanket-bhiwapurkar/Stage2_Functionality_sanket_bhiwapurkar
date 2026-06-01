@@ -26,37 +26,52 @@ const components = {
             CA Department
         </a>
 
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse"
             data-bs-target="#navbarNavDropdown">
             <span class="navbar-toggler-icon"></span>
         </button>
 
         <div class="collapse navbar-collapse" id="navbarNavDropdown">
-            <ul class="navbar-nav ms-md-auto">
+            <ul class="navbar-nav mx-sm-auto">
 
                 <li class="nav-item">
-                    <a class="nav-link" href="index.html" data-page="home">Home</a>
+                    <a class="nav-link" href="index.html" data-page="home">
+                        <i class="bi bi-house-door-fill mx-1"></i>Home
+                    </a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="about.html" data-page="about">About</a>
+                    <a class="nav-link" href="about.html" data-page="about">
+                        <i class="bi bi-info-circle-fill mx-1"></i>About
+                    </a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="events.html" data-page="events">Events</a>
+                    <a class="nav-link" href="events.html" data-page="events">
+                        <i class="bi bi-calendar-event-fill mx-1"></i>Events
+                    </a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="gallery.html" data-page="gallery">Gallery</a>
+                    <a class="nav-link" href="gallery.html" data-page="gallery">
+                        <i class="bi bi-image-fill mx-1"></i>Gallery
+                    </a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="contact.html" data-page="contact">Contact</a>
+                    <a class="nav-link" href="contact.html" data-page="contact">
+                        <i class="bi bi-envelope-fill mx-1"></i>Contact
+                    </a>
                 </li>
 
             </ul>
         </div>
 
+        <div class="d-none d-lg-flex align-items-center gap-2 ms-md-5 border-start ps-1">
+            <span id="temperature">
+                <i class="bi bi-thermometer-half mx-1"></i> Loading...
+            </span>
+        </div>
     </div>
 </nav>
 `,

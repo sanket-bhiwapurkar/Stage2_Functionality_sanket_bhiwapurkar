@@ -97,7 +97,6 @@ body.loaded {
 .navbar-nav .nav-link.active {
   font-weight: 700;
   --bs-navbar-active-color: var(--bs-primary) !important;
-  border-bottom: 2px solid var(--bs-primary);
 }
 
 .nav-link:hover {

@@ -43,6 +43,33 @@ $(document).ready(function () {
       500,
     );
   });
+
+  // Temperature
+  async function loadTemperature() {
+    const latitude = 12.9716;
+    const longitude = 77.5946;
+
+    const url =
+      `https://api.open-meteo.com/v1/forecast` +
+      `?latitude=${latitude}` +
+      `&longitude=${longitude}` +
+      `&current=temperature_2m`;
+
+    try {
+      const response = await fetch(url);
+      const data = await response.json();
+
+      const temperature = Math.round(data.current.temperature_2m);
+
+      $("#temperature").html(
+        `<i class="bi bi-thermometer-half mx-1"></i>${temperature}°C`,
+      );
+    } catch (error) {
+      $("#temperature").html(`<i class="bi bi-thermometer-half mx-1"></i>--°C`);
+    }
+  }
+
+  loadTemperature();
 });
 
 $(window).on("load", function () {

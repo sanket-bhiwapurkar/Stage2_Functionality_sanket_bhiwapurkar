@@ -46,6 +46,7 @@ $(document).ready(function () {
 
   // Temperature
   async function loadTemperature() {
+    // Bangalore's coordinates
     const latitude = 12.9716;
     const longitude = 77.5946;
 

@@ -27,6 +27,21 @@ Designed with a clean modern UI using Bootstrap and custom CSS.
 
 ## 🚀 Features
 
+### New Interactivity Features added (Update)
+
+- Image carousel in Gallery
+- Contact form with input validation
+- Scroll and hover animations in landing page
+
+### Enhanced Interactivity (Update)
+
+- Slide to top button at the bottom.
+- Current temperature in navbar with proper API call.
+- Modal Popup added for contact form submission success.
+- Icons added in Navbar.
+
+### Other Features
+
 - Fully responsive layout
 - Reusable hero sections
 - Dynamic navbar/footer components
